@@ -4,7 +4,9 @@ TODOs:
 - Tokenizer
 
 Links:
-- Learn about transformers: https://www.krupadave.com/articles/everything-about-transformers?x=v3
+- Learn about transformers:
+  - https://www.krupadave.com/articles/everything-about-transformers?x=v3
+  - https://jalammar.github.io/illustrated-transformer/
 - Tokenizer playground: https://tiktokenizer.vercel.app/ from https://youtu.be/7xTGNNLPyMI?si=UFEEp-cZagMS4yga&t=858
 - LLM Visualization: https://bbycroft.net/llm
 - Datasets
