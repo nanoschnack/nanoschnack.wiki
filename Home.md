@@ -13,6 +13,7 @@ Links:
   - https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1 (~100 TB, probably too big for a starter)
 - (Cheap?) compute for training base models: https://lambda.ai/instances
 - Base model playground: https://app.hyperbolic.ai
+- Training walkthrough of Nanocheck: https://www.youtube.com/watch?v=qra052AchPE
 
 Videos:
 - https://www.youtube.com/watch?v=7xTGNNLPyMI – Deep Dive into LLMs like ChatGPT
