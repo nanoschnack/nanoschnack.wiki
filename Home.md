@@ -10,7 +10,7 @@ Links:
 - Datasets
   - https://huggingface.co/spaces/HuggingFaceFW/blogpost-fineweb-v1 (~100 TB, probably too big for a starter)
 - (Cheap?) compute for training base models: https://lambda.ai/instances
-- Investigating base models: https://app.hyperbolic.ai
+- Base model playground: https://app.hyperbolic.ai
 
 Videos:
 - https://www.youtube.com/watch?v=7xTGNNLPyMI – Deep Dive into LLMs like ChatGPT
