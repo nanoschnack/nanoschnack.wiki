@@ -3,6 +3,9 @@ Welcome to the nanoschnack wiki!
 TODOs:
 - Tokenizer
 
+Data Sources:
+- https://huggingface.co/collections/stefanschimanski/nanoschnack
+
 Links:
 - Learn about transformers:
   - https://www.krupadave.com/articles/everything-about-transformers?x=v3
