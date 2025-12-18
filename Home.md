@@ -9,7 +9,7 @@ Data Sources:
 Links:
 - Learn about transformers:
   - https://www.krupadave.com/articles/everything-about-transformers?x=v3
-  - https://jalammar.github.io/illustrated-transformer/
+  - https://jalammar.github.io/illustrated-transformer/ – @sttts's favorite for now
 - Tokenizer playground: https://tiktokenizer.vercel.app/ from https://youtu.be/7xTGNNLPyMI?si=UFEEp-cZagMS4yga&t=858
 - LLM Visualization: https://bbycroft.net/llm
 - Datasets
